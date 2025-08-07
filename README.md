@@ -1,20 +1,51 @@
-# Sistema Integrado de PrevisÃ£o de Surtos de Arboviroses
+# Sistema de Vigilância de Arboviroses - Teófilo Otoni
 
-![Sistema de PrevisÃ£o de Arboviroses](https://example.com/arbovirus-system-banner.jpg)
+Sistema integrado para predição e monitoramento de casos de dengue, zika, chikungunya e febre amarela, utilizando dados reais das APIs governamentais brasileiras.
 
-Este Ã© um sistema integrado de previsÃ£o de surtos de arboviroses desenvolvido para a cidade de TeÃ³filo Otoni em Minas Gerais.
+## ?? Início Rápido
 
-## Funcionalidades Principais
+### Executar Sistema
+```powershell
+.\start.ps1
+```
 
-- Coleta de dados em tempo real de fontes governamentais
-- Processamento e limpeza de dados
-- Modelos de machine learning para previsÃ£o
-- Sistema de alertas inteligente
-- GeraÃ§Ã£o automÃ¡tica de relatÃ³rios
+### URLs do Sistema
+- **Frontend**: http://localhost:3000
+- **Backend API**: http://localhost:8000
+- **Documentação API**: http://localhost:8000/docs
 
-## InstalaÃ§Ã£o
+## ??? Estrutura do Projeto
 
-1. Clone o repositÃ³rio:
-```bash
-git clone https://github.com/seu-usuario/sistema-arboviroses.git
-cd sistema-arboviroses
+- **backend/**: API Python com FastAPI
+- **frontend/**: Interface React com TypeScript
+- **data/**: Dados coletados e processados
+- **models/**: Modelos de Machine Learning treinados
+- **reports/**: Relatórios gerados
+
+## ?? APIs Integradas
+
+- **DATASUS**: Dados hospitalares
+- **SINAN**: Notificações compulsórias  
+- **INMET**: Dados meteorológicos
+- **IBGE**: Informações demográficas
+
+## ?? Modelos de ML
+
+- LSTM Neural Networks
+- Facebook Prophet
+- Random Forest
+- ARIMA
+- Transformer Networks
+
+## ?? Funcionalidades
+
+? Coleta de dados reais das APIs governamentais  
+? Predição de surtos com ML/DL  
+? Sistema de alertas inteligente  
+? Visualizações interativas  
+? Relatórios automatizados  
+? Monitoramento em tempo real  
+
+---
+
+**Desenvolvido para a Vigilância Epidemiológica de Teófilo Otoni, MG**

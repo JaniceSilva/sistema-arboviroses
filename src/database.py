@@ -6,9 +6,14 @@ import os
 import pandas as pd
 from sqlalchemy import create_engine, text
 from dotenv import load_dotenv
+from .collectors import Config
 
-# Carregar variáveis de ambiente
-load_dotenv()
+# Carregar variáveis de ambiente (opcional)
+try:
+    load_dotenv()
+except UnicodeDecodeError:
+    # Ignorar erro de encoding se arquivo .env tiver problemas
+    pass
 
 class DatabaseManager:
     """Gerenciador de banco de dados PostgreSQL real"""
